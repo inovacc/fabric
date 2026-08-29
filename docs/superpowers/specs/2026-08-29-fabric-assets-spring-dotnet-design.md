@@ -2,7 +2,14 @@
 
 ## Status
 
-Proposed and user-reviewed in conversation on 2026-08-29. This document authorizes planning only after the user reviews and approves it. It does not authorize implementation by itself.
+User-reviewed on 2026-08-29; implementation began after explicit direction.
+
+Implemented so far: the public `inovacc/fabric-assets` repository, the
+`assets/` submodule pin in Fabric, a v1 bundle manifest, curated catalog
+allow-list, source-provenance records, and a local fail-closed validator.
+The Spring Boot/.NET template profiles, Fabric importer/packs, goldens, and
+scheduled refresh workflow remain implementation work; the rest of this design
+is therefore a target architecture, not a claim that those profiles exist.
 
 ## 1. Purpose
 
