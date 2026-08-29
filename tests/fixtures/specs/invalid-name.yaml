@@ -1,0 +1,18 @@
+apiVersion: fabric.inovacc.dev/v1alpha1
+kind: Project
+identity:
+  name: Demo Service
+  module: demo_service
+  description: Fabric golden HTTP service
+  owners: [platform-team]
+target: { language: rust, rustEdition: "2024" }
+shape: { kind: httpService }
+interface: { transport: rest, bind: loopback }
+persistence: { driver: sqlite, migrations: true }
+observability: { telemetry: local }
+security: { authentication: none, secrets: referencesOnly }
+dataPolicy: { classification: syntheticNonPii }
+extension: { appModule: true }
+generation: { ownership: strict }
+pack: { id: rust-http-sqlite, version: "1" }
+
